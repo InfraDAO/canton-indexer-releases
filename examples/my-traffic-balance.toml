@@ -12,7 +12,7 @@
 name = "my_traffic_balance"
 source = "lifecycle"
 version = 1
-where = '.template_fqn == "splice-amulet:Splice.DecentralizedSynchronizer:MemberTraffic" and .payload.memberId == "PAR::infradao-devnet-1::12205b62a09e83b520e0a18097871eaaae3dac33069109965f2e217f679661e1d0c1"'
+where = '.template_fqn == "splice-amulet:Splice.DecentralizedSynchronizer:MemberTraffic" and .payload.memberId == "PAR::infradao-devnet-1-r2::12205b62a09e83b520e0a18097871eaaae3dac33069109965f2e217f679661e1d0c1"'
 
 [select]
 member = '.payload.memberId'

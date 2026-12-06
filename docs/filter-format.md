@@ -284,7 +284,7 @@ Everything else is refused when the filter loads:
 The error names the first thing it refuses:
 
 ```text
-jq program `env.HOME` uses the function `env/0`, which a filter may not; see the `select` expression dictionary in docs/filter-format.md
+jq program `env.HOME` uses the function `env/0`, which a filter may not
 ```
 
 The engine does not limit time or memory. `[range(1e9)]` runs out of memory,
@@ -350,9 +350,9 @@ whose digits do not compress fails the index entry past about 5370
 significant digits. Either fails the service's write and halts the filter,
 whatever `on_error` says.
 
-Each queryable column costs disk and insert time. On a `lifecycle` filter,
-any queryable column also makes every archive write new entries in all of
-the table's indexes. Mark only the columns queries filter on.
+Each queryable column costs disk and insert time, and on a `lifecycle`
+filter a new index entry on every archive. Mark only the columns queries
+filter on.
 
 ## Documents
 
